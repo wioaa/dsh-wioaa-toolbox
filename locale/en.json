@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wioaa Toolbox",
+    "description": "One Settings toolbar for wioaa's plugins. Enabled plugin panels share a single tab strip; disabling the toolbox restores each plugin's own Settings entry."
+  }
+}
