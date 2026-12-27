@@ -32,10 +32,10 @@
 
 ## 安装
 
-要求 DSH `0.3.0-rc.4` 或兼容的 `0.3.x`。本包无第三方运行时依赖。
+要求 DSH `0.3.0-rc.4` 至兼容的 `0.4.x`（`engines.dsh` 为 `>=0.3.0-rc.4 <0.5.0-0`）。`0.1.1` 起兼容 `0.4.x`（已实测 `0.4.0-rc.1`），修复升级后因版本范围过窄被插件管理器拒绝加载的问题。本包无第三方运行时依赖。
 
 ```powershell
-dsh plugin --profile desktop add link:I:\DS_Workplace\dsh-wioaa-toolbox
+dsh plugin --profile desktop add link:<path-to-dsh-wioaa-toolbox>
 ```
 
 也可在 DSH 插件管理界面选择这个本地包目录并启用 **Wioaa 工具箱**。客户端改动会热重载；如果当前窗口仍显示旧导航，可重新打开设置页或刷新渲染进程。
@@ -57,4 +57,4 @@ dsh plugin --profile desktop add link:I:\DS_Workplace\dsh-wioaa-toolbox
 & 'C:\Users\yohaq\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe' --test test/*.test.mjs
 ```
 
-客户端 11 项单测覆盖：无 hub 时独立入口、先有工具后有 hub、先有 hub 后有工具、多个 hub、幂等清理、失败挂载与失败清理、排序与快照缓存、注册校验、同 id 重新注册的懒加载隔离、设置节注册及语言字典。四个工具各自的适配测试另验证保留原有面板与独立/聚合切换。本机 DSH 设置页已实际渲染工具箱及嵌入面板；不同版本/窗口的实际保存与重载行为仍以该窗口为准。
+客户端 11 项单测覆盖：无 hub 时独立入口、先有工具后有 hub、先有 hub 后有工具、多个 hub、幂等清理、失败挂载与失败清理、排序与快照缓存、注册校验、同 id 重新注册的懒加载隔离、设置节注册及语言字典。四个工具各自的适配测试另验证保留原有面板与独立/聚合切换。本机 DSH 设置页已实际渲染工具箱及嵌入面板；在 DSH `0.4.0-rc.1` 实机上，启用工具箱时设置页只显示「插件工具栏」并正常渲染四个页签（思考刹车、AI 接口转发、配置工坊、TPS 底栏），停用后四个独立入口自动恢复，重新启用后再次收拢。不同版本/窗口的实际保存与重载行为仍以该窗口为准。
