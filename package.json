@@ -1,6 +1,6 @@
 {
   "name": "dsh-wioaa-toolbox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One native DSH Settings toolbar for wioaa's plugins: when enabled, their configuration panels move into a shared tab strip; when disabled, each plugin restores its own Settings entry.",
   "license": "MIT",
   "author": "wioaa",
@@ -34,7 +34,7 @@
     "toolbox"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": ">=0.3.0-rc.4 <0.5.0-0"
   },
   "dsh": {
     "bundle": {
